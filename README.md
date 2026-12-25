@@ -34,3 +34,6 @@ Haneeshabattu
 ## 📌 Project Purpose
 
 This project was developed to practice frontend web development and create a simple digital platform that provides useful information to farmers.
+## 📸 Screenshots
+
+![AgriGo Home Page](images/home.png)
