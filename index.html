@@ -1,0 +1,175 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgriGo - Farmer Support Platform</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>🌱 AgriGo</h1>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#crops">Crops</a>
+            <a href="#schemes">Schemes</a>
+            <a href="#weather">Weather</a>
+            <a href="#register">Register</a>
+            <a href="login.html">Login</a>
+            <a href="signup.html">Sign Up</a>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home" class="hero">
+        <h2>Welcome to AgriGo 🌾</h2>
+        <p>Your Smart Farming Support Platform</p>
+        <p>Information and support for every farmer.</p>
+        <a href="#register" class="btn">Register Now</a>
+    </section>
+
+    <!-- Crop Information -->
+    <section id="crops">
+        <h2>🌿 Crop Information</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>🌾 Rice</h3>
+                <p>Rice is one of the most important food crops.</p>
+            </div>
+
+            <div class="card">
+                <h3>🌽 Maize</h3>
+                <p>Maize is used for food and animal feed.</p>
+            </div>
+
+            <div class="card">
+                <h3>🌿 Cotton</h3>
+                <p>Cotton is an important commercial crop.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Government Schemes -->
+    <section id="schemes">
+        <h2>🏛️ Government Schemes</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>PM Kisan</h3>
+                <p>Financial support for eligible farmers.</p>
+                <a href="https://pmkisan.gov.in/" target="_blank">
+                    Visit Website
+                </a>
+            </div>
+
+            <div class="card">
+                <h3>Crop Insurance</h3>
+                <p>Insurance support for eligible farmers.</p>
+                <a href="https://pmfby.gov.in/" target="_blank">
+                    Visit Website
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Weather Information -->
+    <section id="weather">
+        <h2>🌦️ Weather Information</h2>
+
+        <div class="weather-box">
+
+            <p>Enter your village or city name to check weather.</p>
+
+            <input
+                type="text"
+                id="cityInput"
+                placeholder="Enter Village or City Name"
+            >
+
+            <button type="button" id="weatherBtn">
+                Get Weather
+            </button>
+
+            <div id="weatherResult">
+                <p>Weather details will appear here.</p>
+            </div>
+
+        </div>
+
+        <p>
+            Weather data by
+            <a href="https://open-meteo.com/" target="_blank">
+                Open-Meteo
+            </a>
+        </p>
+    </section>
+
+    <!-- Farmer Registration -->
+    <section id="register">
+        <h2>👨‍🌾 Farmer Registration</h2>
+
+        <form id="farmerForm">
+
+            <input
+                type="text"
+                id="farmerName"
+                placeholder="Enter Farmer Name"
+                required
+            >
+
+            <input
+                type="tel"
+                id="farmerPhone"
+                placeholder="Enter Phone Number"
+                required
+            >
+
+            <input
+                type="text"
+                id="farmerVillage"
+                placeholder="Enter Village Name"
+                required
+            >
+
+            <input
+                type="text"
+                id="farmerCrop"
+                placeholder="Enter Crop Name"
+                required
+            >
+
+            <button type="submit">Submit Registration</button>
+
+            <p id="farmerMessage"></p>
+
+        </form>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>📞 Contact Us</h2>
+        <p>Email: support@agrigo.com</p>
+        <p>AgriGo - Supporting Farmers 🌱</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 AgriGo. All Rights Reserved.</p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
